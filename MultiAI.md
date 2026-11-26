@@ -1,0 +1,1 @@
+MultiAI is a project that uses llama.cpp to let you run open-source models on your phone.
